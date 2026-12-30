@@ -1,11 +1,11 @@
 {
-  "version": "1.2.3",
-  "notes": "La flèche ouvre seulement le panneau des icônes, juste au-dessus de la barre en verre.",
-  "pub_date": "2026-12-30T19:25:54Z",
+  "version": "1.3.0",
+  "notes": "Mode Jeu complet, test FPS avant/après, barre sur chaque écran, aperçu des fenêtres, menu Démarrer COSA, thèmes et fonds animés, doublons, désinstalleur et alertes.",
+  "pub_date": "2026-12-30T20:15:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzlxMXJ4eXBkcFJkQkhpek56T2ptT25wSXVTSFd3U003VTZzb1NRN3IzSnp2dFZsci9lazhjaHN0b1ZxL1VsQkFCVzlYUlJkeFNyeXFXZk4zM09YdVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU4NTkxCWZpbGU6Q09TQSBPcHRpXzEuMi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMwo4a09JcjJYUVBFZHpZZVFyaVZ6OEpuZGQ3bklmVTJqMmZnbmNIRkx3NzJkYlFlaVB0VWFqQUoyc3hCWVU4QnFyUk1BVGZheStiS3JDSDFJUDJpUkhEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.3/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzNCUDVuRHlreFkzNWh6c2ZKa05VdTFDbkQ2UVM4eThFRkdDQ0IxRFBFMC9ySk9xTHFlcXEweDVWcGoyTVl1V0tBdGZadE1rL1JNRTE0bzdxeHVCNVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYxNzE2CWZpbGU6Q09TQSBPcHRpXzEuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMApHaUc1STQwdzRWaWYzRXNiNW9SRHQzZWZueWtXRjE1L3dncmR5V3Z2b0NOcStpWUlZakRTazFUZjB4dEMxZjRZb3lZQU1JYmhpWSt3NTBOelpOakVBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.3.0/COSA-Opti-setup.exe"
     }
   }
 }
