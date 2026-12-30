@@ -1,11 +1,11 @@
 {
-  "version": "1.3.1",
-  "notes": "Doublons : les outils de développement et les programmes installés ne sont plus proposés.",
-  "pub_date": "2026-12-30T20:37:13Z",
+  "version": "1.3.2",
+  "notes": "Doublons : les dossiers de jeux, de builds et de projets sont ignorés sur tous les disques.",
+  "pub_date": "2026-12-30T20:48:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzhzSlhsV2Q2SWVwb2M5SHRuRXd3QkxrN3JqeW1sWGw0Mi84YTRMeXpKQVh0OGpla1JuME9NVnJXSHZWRDMrOFpicGRmaXB2dngzOGhsVUF3ZmU0a3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYzMDMyCWZpbGU6Q09TQSBPcHRpXzEuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMQppRENWS3hidzdjY0g5U2Nsb2tqQ0VzL1R3emJud2JQU20ydGN4bXYxaVUvVU5QaHJ3TGdhM1NHczRvNHBzbENaTDE3RGMwRkhvdjEydXBzWG54S1ZDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.3.1/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzBaUzZLRnFGS01YUlZtVm1FRFgxMFkvUHpNbE9Obit2K3p0WjBQb0xBUlV1eU1DNDVPSllJc1ErbmovVnZaRUhHNXNyazZGa1h0dEFualNaQUgvamdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYzNzM4CWZpbGU6Q09TQSBPcHRpXzEuMy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMgptcmQ3aUVkNkI0SFNXVVpsNFpHRjQ4YjVybTFBQ1FHeEE0QTdCN29rWWhQU3l5RlpiVEVRSmhrbWw1TWhlTTZibWNGN0ozcEFTbVZmeXNOLzJad3NCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.3.2/COSA-Opti-setup.exe"
     }
   }
 }
