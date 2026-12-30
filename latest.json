@@ -1,11 +1,11 @@
 {
-  "version": "1.2.1",
-  "notes": "La barre en verre revient toute seule si un autre programme la masque.",
-  "pub_date": "2026-12-30T12:37:14Z",
+  "version": "1.2.2",
+  "notes": "Barre en verre stable : elle ne saute plus et ne clignote plus au survol ou quand la musique change.",
+  "pub_date": "2026-12-30T12:55:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzJXSTM0MTdQOUc0d3lUUjlSc3UzcVJscDljSkxxMElOMVNpcTMydUdpdTNYWkxtMUlaeHpFV3NaUHZzM095MXJySzJ2VzUxYVNNcGR2QkdudnNPc0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0MjM0CWZpbGU6Q09TQSBPcHRpXzEuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMQpObk9JOUpnU28xelcrTTFPMGdPOG8rSVl0LzZ3VjBETWJwck1LdTVzeGxMYlZHS0k4dUxyTnJZUDlwZXl2Zk41cEMxQVBKQXJrTnpLbVJNazFJQklBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.1/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzdsTVlBZXR5SGxFTkFFbXowcVNRditFVHgxTWw0RzhyQXVQOTN6aXh6ZmhUVHdHR0x6czY3TUVqemtXTEV0djVmSHNWdGhqUkUvU2hIQWlyWDJIREE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1MzI2CWZpbGU6Q09TQSBPcHRpXzEuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMgpCK1JIRHVKL0F4b3pGMlBybnlXUHd0Q09GNXFEOFNLUmFWVTVrUmgrdk1NOTB5SkttWjFtS1hMblJnMldIV3c0dDJ0N3hwSWt3TFgwem5pMnJSRmRCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.2/COSA-Opti-setup.exe"
     }
   }
 }
