@@ -1,0 +1,11 @@
+{
+  "version": "1.1.1",
+  "notes": "Page Mémoire RAM, mises à jour automatiques, barre en verre corrigée.",
+  "pub_date": "2026-12-30T11:25:20Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzk3R2hHNmxBTjBObUJ4Y3RHQVUzNTFNdEo4T05vYWxaQ0FxTi85K2FFR3ZNOUpUSFNjRGlnYWZpREgyaVRWUTQvRnNpT1lBaG9ydXc5QlpnbXNZUlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI5OTE5CWZpbGU6Q09TQSBPcHRpXzEuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMQpkSUxld2ttRDEzTFY2TUJZQ1FJbFVqMldmbU4vRE42WVNrUVB0OVpFbjI0TGlEZjR6WWI2SWdFT2tZc2pKK0lWVWxicm1GSmJPRnEzSWg2SUkvWDBBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.1.1/COSA-Opti-setup.exe"
+    }
+  }
+}
