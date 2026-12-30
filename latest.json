@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "notes": "Mode Jeu complet, test FPS avant/après, barre sur chaque écran, aperçu des fenêtres, menu Démarrer COSA, thèmes et fonds animés, doublons, désinstalleur et alertes.",
-  "pub_date": "2026-12-30T20:15:16Z",
+  "version": "1.3.1",
+  "notes": "Doublons : les outils de développement et les programmes installés ne sont plus proposés.",
+  "pub_date": "2026-12-30T20:37:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzNCUDVuRHlreFkzNWh6c2ZKa05VdTFDbkQ2UVM4eThFRkdDQ0IxRFBFMC9ySk9xTHFlcXEweDVWcGoyTVl1V0tBdGZadE1rL1JNRTE0bzdxeHVCNVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYxNzE2CWZpbGU6Q09TQSBPcHRpXzEuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMApHaUc1STQwdzRWaWYzRXNiNW9SRHQzZWZueWtXRjE1L3dncmR5V3Z2b0NOcStpWUlZakRTazFUZjB4dEMxZjRZb3lZQU1JYmhpWSt3NTBOelpOakVBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.3.0/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzhzSlhsV2Q2SWVwb2M5SHRuRXd3QkxrN3JqeW1sWGw0Mi84YTRMeXpKQVh0OGpla1JuME9NVnJXSHZWRDMrOFpicGRmaXB2dngzOGhsVUF3ZmU0a3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjYzMDMyCWZpbGU6Q09TQSBPcHRpXzEuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMQppRENWS3hidzdjY0g5U2Nsb2tqQ0VzL1R3emJud2JQU20ydGN4bXYxaVUvVU5QaHJ3TGdhM1NHczRvNHBzbENaTDE3RGMwRkhvdjEydXBzWG54S1ZDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.3.1/COSA-Opti-setup.exe"
     }
   }
 }
