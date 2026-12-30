@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "Barre en verre : celle de Windows disparaît vraiment, nouveau design, musique en cours et limites Claude. Fonds d'écran COSA.",
-  "pub_date": "2026-12-30T11:57:12Z",
+  "version": "1.2.1",
+  "notes": "La barre en verre revient toute seule si un autre programme la masque.",
+  "pub_date": "2026-12-30T12:37:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJL3hlV2pKUmMrY1NVWG5ha0NuR2hBZEJIZVVYdGR3OFFkYXFOMW9VZ1FJQk9LN2I3bXZQRSt4YnlleTBDNkIrVmFVaS9YMGFZUzlIVzFqQnVlYlVRU0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMxODMyCWZpbGU6Q09TQSBPcHRpXzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMApzOHN0b3VVSFlFdkVnZy80ZStMcm9QeEt1cHRnWTdGOXBmdU9sV3dyd2JwQjVDTVQwNXkwNmZlbWlJaGt6d0NNME5DbFhQaWE2ekdPMVdjRzZ5SytCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.0/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzJXSTM0MTdQOUc0d3lUUjlSc3UzcVJscDljSkxxMElOMVNpcTMydUdpdTNYWkxtMUlaeHpFV3NaUHZzM095MXJySzJ2VzUxYVNNcGR2QkdudnNPc0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM0MjM0CWZpbGU6Q09TQSBPcHRpXzEuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMQpObk9JOUpnU28xelcrTTFPMGdPOG8rSVl0LzZ3VjBETWJwck1LdTVzeGxMYlZHS0k4dUxyTnJZUDlwZXl2Zk41cEMxQVBKQXJrTnpLbVJNazFJQklBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.1/COSA-Opti-setup.exe"
     }
   }
 }
