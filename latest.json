@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
-  "notes": "Barre en verre stable : elle ne saute plus et ne clignote plus au survol ou quand la musique change.",
-  "pub_date": "2026-12-30T12:55:26Z",
+  "version": "1.2.3",
+  "notes": "La flèche ouvre seulement le panneau des icônes, juste au-dessus de la barre en verre.",
+  "pub_date": "2026-12-30T19:25:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzdsTVlBZXR5SGxFTkFFbXowcVNRditFVHgxTWw0RzhyQXVQOTN6aXh6ZmhUVHdHR0x6czY3TUVqemtXTEV0djVmSHNWdGhqUkUvU2hIQWlyWDJIREE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1MzI2CWZpbGU6Q09TQSBPcHRpXzEuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMgpCK1JIRHVKL0F4b3pGMlBybnlXUHd0Q09GNXFEOFNLUmFWVTVrUmgrdk1NOTB5SkttWjFtS1hMblJnMldIV3c0dDJ0N3hwSWt3TFgwem5pMnJSRmRCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.2/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzlxMXJ4eXBkcFJkQkhpek56T2ptT25wSXVTSFd3U003VTZzb1NRN3IzSnp2dFZsci9lazhjaHN0b1ZxL1VsQkFCVzlYUlJkeFNyeXFXZk4zM09YdVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU4NTkxCWZpbGU6Q09TQSBPcHRpXzEuMi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMwo4a09JcjJYUVBFZHpZZVFyaVZ6OEpuZGQ3bklmVTJqMmZnbmNIRkx3NzJkYlFlaVB0VWFqQUoyc3hCWVU4QnFyUk1BVGZheStiS3JDSDFJUDJpUkhEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.3/COSA-Opti-setup.exe"
     }
   }
 }

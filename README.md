@@ -2,6 +2,6 @@
 
 Utilitaire d'optimisation pour Windows 10 et 11.
 
-**[Télécharger COSA Opti 1.2.2](https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.2/COSA-Opti-setup.exe)**
+**[Télécharger COSA Opti 1.2.3](https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.2.3/COSA-Opti-setup.exe)**
 
 L'application se met ensuite à jour toute seule. Chaque version est signée et vérifiée avant l'installation.
