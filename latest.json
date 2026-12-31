@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "notes": "Pack Fortnite (Potato, Compétitif, Équilibré, Reflex, limite d'images) et profil Gaming plus complet.",
-  "pub_date": "2026-12-31T10:14:15Z",
+  "pub_date": "2026-12-31T10:20:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzR3bE5yMDVRNlgzSUZaeGxnSmJubURoeGc3dzZvRU5Lc3NJd2c2WGFweDRiZFRIcWtqRVU1MHpGdjdJQlZuOXlLMS9sRU9YZTVsUjBYOFRHZFo5NWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEyMDU0CWZpbGU6Q09TQSBPcHRpXzEuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMApDSUtRSGlyQmF0VVZmZFBLQTlUcDhidDI3NC84Y1hDS1RneXlDY1pEVW0zamRQeC9pbnppSzAxUXl0Wkg0eEt4b005Z2oweTIvSy9MVVBJOVRmU09DUT09Cg==",
-      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.4.0/COSA-Opti-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlZyS296elpJLzNFeTRXR0xJd2xsYUppWFhmajJmanRyZUFzMDhneVp3UWFXQVZmVzJnVDZCQzNvdmZZL0hDWnNUL2E5UXR0NS9iZ1g1UC9jcUVYdytBVFU3UGhvK3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEyNDM3CWZpbGU6Q09TQSBPcHRpXzEuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMQovdkJZcFRPQXlQdHl4K09pODFQU09ua0pRWExUaTZCNUhEMWdsclViUkxWU3crZ04veGhOZHBVNzZzTkxBTkVFTzdwb3V6bzcwcUlFbkFjVTNmYUNEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/yuzrey2706/cosa-opti/main/versions/1.4.1/COSA-Opti-setup.exe"
     }
   }
 }
